@@ -1,4 +1,4 @@
-import mongoose, { Schema, model } from "mongoose";
+import mongoose, { Schema, model, type Model } from "mongoose";
 import { PortfolioContent } from "@/lib/portfolio-content";
 
 // Define the portfolio schema
@@ -95,6 +95,6 @@ const portfolioSchema = new Schema<PortfolioContent>(
 );
 
 // Create or get the model
-const Portfolio = mongoose.models.Portfolio || model<PortfolioContent>("Portfolio", portfolioSchema);
+const Portfolio = (mongoose.models.Portfolio as Model<PortfolioContent>) || model<PortfolioContent>("Portfolio", portfolioSchema);
 
 export default Portfolio;

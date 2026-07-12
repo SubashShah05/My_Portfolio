@@ -7,6 +7,7 @@
  * and creates the .env.local file for your portfolio.
  */
 
+/* eslint-disable @typescript-eslint/no-require-imports */
 const bcryptjs = require("bcryptjs");
 const readline = require("readline");
 const fs = require("fs");
@@ -64,6 +65,7 @@ JWT_SECRET=${finalJwtSecret}
 
 # Admin Credentials
 ADMIN_EMAIL=${email}
+ADMIN_PASSWORD=${password}
 ADMIN_PASSWORD_HASH=${passwordHash}
 
 # Application

@@ -1,3 +1,4 @@
+/* eslint-disable @typescript-eslint/no-require-imports */
 const bcryptjs = require('bcryptjs');
 const crypto = require('crypto');
 const fs = require('fs');
@@ -17,6 +18,7 @@ JWT_SECRET=${jwtSecret}
 
 # Admin Credentials
 ADMIN_EMAIL=admin@example.com
+ADMIN_PASSWORD=password123
 ADMIN_PASSWORD_HASH=${hash}
 
 # Application

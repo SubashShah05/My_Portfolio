@@ -1,4 +1,4 @@
-import type { ComponentType, SVGProps } from "react";
+import { createElement, type ComponentType, type SVGProps } from "react";
 import {
   BrainCircuit,
   Blocks,
@@ -95,5 +95,5 @@ export function getSkillIconColor(label: string) {
 
 export function SkillIcon({ icon, className }: { icon: string; className?: string }) {
   const IconComponent = getSkillIconComponent(icon);
-  return <IconComponent className={className} />;
+  return createElement(IconComponent, { className });
 }

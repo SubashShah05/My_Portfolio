@@ -11,7 +11,14 @@ interface CachedConnection {
   promise: Promise<typeof mongoose> | null;
 }
 
-const cached: CachedConnection = { conn: null, promise: null };
+declare global {
+  var mongooseCache: CachedConnection | undefined;
+}
+
+const cached: CachedConnection = globalThis.mongooseCache ?? { conn: null, promise: null };
+if (!globalThis.mongooseCache) {
+  globalThis.mongooseCache = cached;
+}
 
 export async function connectToDatabase() {
   if (cached.conn) {

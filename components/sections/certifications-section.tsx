@@ -73,11 +73,9 @@ export function CertificationsSection() {
       return;
     }
 
-    const newTab = window.open("", "_blank", "noopener,noreferrer");
-    if (newTab) {
-      newTab.location.href = href;
-    } else {
-      window.location.href = href;
+    const newTab = window.open(href, "_blank", "noopener,noreferrer");
+    if (!newTab) {
+      window.location.assign(href);
     }
   };
 
