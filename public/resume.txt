@@ -1,6 +1,0 @@
-Subash Shah
-Software Engineer | MERN Stack Developer | Generative AI
-
-Experienced in building modern web products with React, Next.js, Node.js, and AI-assisted interfaces.
-
-Contact: suwashshah5@gmail.com
